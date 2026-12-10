@@ -7,11 +7,12 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "nodenext",
-    "target": "esnext",
+    "module": "ESNext", // Використовуємо сучасні модулі (import/export)
+    "target": "ES6", // На яку версію JS перетворювати код (ES6 підтримують усі сучасні браузери)
     "types": [],
     // For nodejs:
-    // "lib": ["esnext"],
+    "lib": ["DOM", "DOM.Iterable", "ES6"],
+    "allowJs": true, // Дозволяємо додавати звичайні .js файли, якщо треба
     // "types": ["node"],
     // and npm install -D @types/node
 
@@ -27,18 +28,25 @@
     // Style Options
     // "noImplicitReturns": true,
     // "noImplicitOverride": true,
-    // "noUnusedLocals": true,
-    // "noUnusedParameters": true,
     // "noFallthroughCasesInSwitch": true,
     // "noPropertyAccessFromIndexSignature": true,
 
     // Recommended Options
-    "strict": true,
+    /* Рівень строгості перевірок */
+    "strict": true, // Вмикає всі строгі перевірки (включаючи strictNullChecks)
+    "noImplicitAny": true, // Забороняє залишати типи як "any" без явного вказання
+    "strictNullChecks": true, // Змушує перевіряти DOM-елементи на існування (if (container) 
+    /* Додатковий захист від багів */
+    "noUnusedLocals": true, // Попереджає про створені, але не використані змінні
+    "noUnusedParameters": true, // Попереджає про невикористані аргументи у функціях
+    "removeComments": false, // Зберігати коментарі після компіляції (можна змінити на true)
+
     "jsx": "react-jsx",
     "verbatimModuleSyntax": false,
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true
-  }
+  },
+  "include": ["src/**/*"] // Компілятор стежитиме лише за файлами всередині папки src
 }
