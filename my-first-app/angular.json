@@ -30,6 +30,7 @@
           },
           "configurations": {
             "production": {
+              "baseHref": "/my-first-app/dist/my-first-app/browser/",
               "budgets": [
                 {
                   "type": "initial",
