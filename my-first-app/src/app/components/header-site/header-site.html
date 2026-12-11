@@ -1,0 +1,20 @@
+<header class="header-site">
+  <img
+    class="header-site__avatar"
+    [src]="avatarUrl"
+    [alt]="username"
+    width="96"
+    height="96"
+    (error)="onAvatarError($event)"
+  />
+  <h2>{{ username }}</h2>
+  <p>{{ role }}</p>
+
+  @if (isLoggedIn) {
+    <p>Вітаємо, Олексію!</p>
+    <button (click)="logout()">Вийти</button>
+  } @else {
+    <button (click)="login()">Увійти</button>
+    <button (click)="register()">Зареєструватися</button>
+  }
+</header>

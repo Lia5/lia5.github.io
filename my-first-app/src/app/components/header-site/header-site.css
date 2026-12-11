@@ -1,0 +1,51 @@
+.header-site {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 24px;
+  border-bottom: 1px solid #e2e5ea;
+  background: #fff;
+}
+
+.header-site__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e2e5ea;
+}
+
+.header-site h2,
+.header-site p {
+  margin: 0;
+}
+
+.header-site h2 {
+  font-size: 1.125rem;
+}
+
+/* Роль: відсуває привітання та кнопки до правого краю */
+.header-site h2 + p {
+  margin-right: auto;
+  color: #6b7280;
+}
+
+.header-site button {
+  padding: 8px 16px;
+  border: 1px solid #1d4ed8;
+  border-radius: 6px;
+  background: #1d4ed8;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.header-site button:hover {
+  background: #1e40af;
+}
+
+.header-site button:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
