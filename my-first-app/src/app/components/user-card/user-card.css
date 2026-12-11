@@ -1,0 +1,40 @@
+.user-card {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 16px;
+}
+
+.user-card__avatar {
+  display: block;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e2e5ea;
+}
+
+.user-card button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #1d4ed8;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.user-card button:hover:not(:disabled) {
+  background: #1e40af;
+}
+
+.user-card button:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+.user-card button:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}

@@ -1,0 +1,15 @@
+<div class="user-card">
+  <img
+    class="user-card__avatar"
+    [src]="avatarUrl"
+    [alt]="username"
+    width="96"
+    height="96"
+    (error)="onAvatarError($event)"
+  />
+  <h2>{{ username }}</h2>
+  <p>{{ role }}</p>
+  <p>Кількість навичок: {{ skillsCount }}</p>
+  <p>Чи онлайн?: {{ isOnline ? 'Так' : 'Ні' }}</p>
+  <button [disabled]="isOnline === false">Надіслати повідомлення</button>
+</div>
