@@ -1,0 +1,24 @@
+<div class="buttons">
+  <button (click)="setStatus('pending')">Очікує</button>
+  <button (click)="setStatus('shipping')">В дорозі</button>
+  <button (click)="setStatus('delivered')">Доставлено</button>
+  <button (click)="setStatus('cancelled')">Скасовано</button>
+</div>
+
+@switch (orderStatus) {
+  @case ('pending') {
+    <p class="status"><span class="dot dot--pending"></span>Очікує підтвердження</p>
+  }
+  @case ('shipping') {
+    <p class="status"><span class="dot dot--shipping"></span>В дорозі</p>
+  }
+  @case ('delivered') {
+    <p class="status"><span class="dot dot--delivered"></span>Доставлено</p>
+  }
+  @case ('cancelled') {
+    <p class="status"><span class="dot dot--cancelled"></span>Скасовано</p>
+  }
+  @default {
+    <p class="status">Невідомий статус</p>
+  }
+}

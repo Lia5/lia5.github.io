@@ -1,0 +1,7 @@
+<button (click)="toggle()" class="btn btn-primary btn-show">
+  {{ showDetails ? 'Приховати деталі' : 'Показати деталі' }}
+</button>
+
+@if (showDetails) {
+  <p>Text</p>
+}

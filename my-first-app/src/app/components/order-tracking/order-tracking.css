@@ -1,0 +1,23 @@
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+  margin-bottom: 16px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.dot--pending   { background: #f5a623; }
+.dot--shipping  { background: #3b82f6; }
+.dot--delivered { background: #22c55e; }
+.dot--cancelled { background: #ef4444; }
