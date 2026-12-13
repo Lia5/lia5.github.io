@@ -54,6 +54,11 @@
       <div style="margin-top: 20px">Lesson 38</div>
       <button-show></button-show>
       <order-tracking></order-tracking>
+      <div style="margin-top: 20px">Lesson 41</div>
+      <h3>Батьківський компонент (значення: {{ parentCount() }})</h3>
+      <app-custom-counter [(count)]="parentCount"></app-custom-counter>
+      <h3>Зв'язування зі звичайною змінною (значення: {{ plainCount }})</h3>
+      <app-custom-counter [(count)]="plainCount"></app-custom-counter>
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
     <div class="right-side">
