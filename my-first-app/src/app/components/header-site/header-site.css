@@ -49,3 +49,16 @@
   outline: 2px solid #1d4ed8;
   outline-offset: 2px;
 }
+nav {
+  display: flex;
+  gap: 12px;
+  margin-left: auto;
+}
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+nav a.active {
+  text-decoration: underline;
+}

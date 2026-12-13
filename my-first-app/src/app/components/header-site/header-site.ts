@@ -1,8 +1,10 @@
+import { RouterLink, RouterLinkActive } from '@angular/router';
 import { Component } from '@angular/core';
 import { User } from './../../models/user';
 
 @Component({
   selector: 'header-site',
+  imports: [RouterLink, RouterLinkActive],
   templateUrl: './header-site.html',
   styleUrl: './header-site.css',
 })

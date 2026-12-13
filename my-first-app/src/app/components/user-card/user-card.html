@@ -11,5 +11,5 @@
   <p>{{ role }}</p>
   <p>Кількість навичок: {{ skillsCount }}</p>
   <p>Чи онлайн?: {{ isOnline ? 'Так' : 'Ні' }}</p>
-  <button [disabled]="isOnline === false">Надіслати повідомлення</button>
+  <button class="btn btn-primary" [disabled]="isOnline === false">Надіслати повідомлення</button>
 </div>

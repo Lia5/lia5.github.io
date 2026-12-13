@@ -1,0 +1,12 @@
+<button class="btn btn-primary" type="button" (click)="toggle()">
+  {{ isVisible() ? 'Приховати мапу' : 'Показати місцезнаходження на мапі' }}
+</button>
+
+@if (isVisible()) {
+  <iframe
+    class="map"
+    [src]="mapUrl()"
+    title="Місцезнаходження на мапі"
+    loading="lazy"
+  ></iframe>
+}
