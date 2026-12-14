@@ -51,14 +51,24 @@
       <p>Congratulations! Your app is running. 🎉</p>
       <user-profile></user-profile>
       <user-card></user-card>
-      <div style="margin-top: 20px">Lesson 38</div>
-      <button-show></button-show>
+      <div class="lesson">Lesson 38</div>
+      <button-show ></button-show>
+      <br>
+      <div style="margin-top: 20px"></div>
+      <button-custom hint="Натисніть, щоб зберегти">Зберегти зміни</button-custom>
       <order-tracking></order-tracking>
-      <div style="margin-top: 20px">Lesson 41</div>
+      <div class="lesson">Lesson 41</div>
       <h3>Батьківський компонент (значення: {{ parentCount() }})</h3>
       <app-custom-counter [(count)]="parentCount"></app-custom-counter>
       <h3>Зв'язування зі звичайною змінною (значення: {{ plainCount }})</h3>
       <app-custom-counter [(count)]="plainCount"></app-custom-counter>
+      <div class="lesson">Lesson 42</div>
+      <p appHighlight defaultColor="violet">Фіолетовий (дефолт)</p>
+      <p appHighlight appSelected="lightblue" defaultColor="violet">Блакитний</p>
+      <p appHighlight [appSelected]="'#ffcccc'">Рожевий</p>
+      <p appHighlight>Червоний (запасний колір з директиви)</p>
+      <div style="margin-top: 20px">only digits</div>
+      <input type="text" appOnlyDigits placeholder="Лише цифри" />
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
     <div class="right-side">
