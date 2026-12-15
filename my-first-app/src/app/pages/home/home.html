@@ -69,6 +69,13 @@
       <p appHighlight>Червоний (запасний колір з директиви)</p>
       <div style="margin-top: 20px">only digits</div>
       <input type="text" appOnlyDigits placeholder="Лише цифри" />
+      <div class="lesson">Lesson 43</div>
+      <p>{{ longDescription | truncate }}</p> <!-- 20 символів + ... -->
+      <p>{{ longDescription | truncate:50 }}</p> <!-- 50 символів + ... -->
+      <p>{{ longDescription | truncate:50:' [читати далі]' }}</p>
+      <p>{{ '4149499100001234' | mask }}</p> <!-- ************1234 -->
+      <p>{{ '380501234567' | mask: 3 }}</p> <!-- *********567 -->
+      <p>{{ '4149499100001234' | mask: 5 : '•' }}</p> <!-- •••••••••••01234 -->
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
     <div class="right-side">
